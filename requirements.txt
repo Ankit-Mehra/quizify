@@ -67,7 +67,7 @@ pydantic==2.11.0
 pydantic_core==2.33.0
 pyee==11.0.1
 Pygments==2.19.1
-PyJWT==2.10.1
+PyJWT==2.15.0
 PyMuPDF==1.25.4
 pyparsing==3.2.3
 pytest==8.3.5
